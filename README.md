@@ -1,4 +1,4 @@
-FreeCAD-GDT
+Blackjack_simulation
 ===========
 
 [![forthebadge made-with-python](http://ForTheBadge.com/images/badges/made-with-python.svg)](https://www.python.org/)
@@ -22,9 +22,9 @@ The implementation of the software is done as a module of the parametric modelin
 Installing
 ----------
 
-Download and install your corresponding version of FreeCAD from [wiki Download page](http://www.freecadweb.org/wiki/Download) and then copy the FreeCAD-GDT folder to the directory Mod of the application FreeCAD.
+Download and install your corresponding version of FreeCAD from [wiki Download page](http://www.freecadweb.org/wiki/Download) and then copy the Blackjack_simulation folder to the directory Mod of the application FreeCAD.
 
-### Requirements
+# Blackjack_simulation
 
 - Coin3D (4.0+) It is recommended to have Coin version 4.0 or higher installed but also works with version 3.0 but with some visual changes.
 
@@ -54,4 +54,4 @@ Commands
 
 ----
 
-### :scroll: License ? [![GitHub license](https://img.shields.io/github/license/juanvanyo/FreeCAD-GDT.svg)](https://github.com/juanvanyo/FreeCAD-GDT/blob/master/LICENSE)
+### :scroll: License ? [![GitHub license](https://img.shields.io/github/license/juanvanyo/Blackjack_simulation.svg)](https://github.com/juanvanyo/Blackjack_simulation/blob/master/LICENSE)
